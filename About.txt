@@ -1,5 +1,9 @@
 About files of master branch
 
 this is updates on
+<<<<<<< HEAD
 
 This is updated from Master branch.
+=======
+This is updated from Admin branch.
+>>>>>>> Admin
